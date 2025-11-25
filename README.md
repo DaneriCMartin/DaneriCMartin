@@ -50,4 +50,3 @@ Automatización para ordenar carpetas, renombrar archivos y crear estructuras in
 
 ### Gracias por visitar mi perfil 🙌  
 Siempre abierto a colaborar o aprender algo nuevo.
-chore: add profile README
